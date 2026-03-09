@@ -1,0 +1,275 @@
+Readers-Writers Simulation Log
+==================================================
+
+Time: 2026-03-09 22:27:27
+Thread: Reader-1
+Action: Reader finished
+Replica used: 0
+Readers on each replica: [0, 0, 1]
+Writer active: False
+Current file contents:
+Replica 0: Shared file before writer update
+Replica 1: Shared file before writer update
+Replica 2: Shared file before writer update
+--------------------------------------------------
+
+Time: 2026-03-09 22:27:28
+Thread: Reader-3
+Action: Reader finished
+Replica used: 2
+Readers on each replica: [0, 0, 0]
+Writer active: False
+Current file contents:
+Replica 0: Shared file before writer update
+Replica 1: Shared file before writer update
+Replica 2: Shared file before writer update
+--------------------------------------------------
+
+Time: 2026-03-09 22:27:29
+Thread: Writer
+Action: Writer finished updating replicas
+Readers on each replica: [0, 0, 0]
+Writer active: True
+Current file contents:
+Replica 0: Updated by writer (version 1) at 22:27:28
+Replica 1: Updated by writer (version 1) at 22:27:28
+Replica 2: Updated by writer (version 1) at 22:27:28
+--------------------------------------------------
+
+Time: 2026-03-09 22:27:30
+Thread: Reader-5
+Action: Reader finished
+Replica used: 1
+Readers on each replica: [2, 1, 3]
+Writer active: False
+Current file contents:
+Replica 0: Updated by writer (version 1) at 22:27:28
+Replica 1: Updated by writer (version 1) at 22:27:28
+Replica 2: Updated by writer (version 1) at 22:27:28
+--------------------------------------------------
+
+Time: 2026-03-09 22:27:30
+Thread: Reader-7
+Action: Reader finished
+Replica used: 2
+Readers on each replica: [2, 1, 2]
+Writer active: False
+Current file contents:
+Replica 0: Updated by writer (version 1) at 22:27:28
+Replica 1: Updated by writer (version 1) at 22:27:28
+Replica 2: Updated by writer (version 1) at 22:27:28
+--------------------------------------------------
+
+Time: 2026-03-09 22:27:30
+Thread: Reader-2
+Action: Reader finished
+Replica used: 2
+Readers on each replica: [2, 1, 1]
+Writer active: False
+Current file contents:
+Replica 0: Updated by writer (version 1) at 22:27:28
+Replica 1: Updated by writer (version 1) at 22:27:28
+Replica 2: Updated by writer (version 1) at 22:27:28
+--------------------------------------------------
+
+Time: 2026-03-09 22:27:30
+Thread: Reader-10
+Action: Reader finished
+Replica used: 0
+Readers on each replica: [1, 1, 2]
+Writer active: False
+Current file contents:
+Replica 0: Updated by writer (version 1) at 22:27:28
+Replica 1: Updated by writer (version 1) at 22:27:28
+Replica 2: Updated by writer (version 1) at 22:27:28
+--------------------------------------------------
+
+Time: 2026-03-09 22:27:30
+Thread: Reader-4
+Action: Reader finished
+Replica used: 0
+Readers on each replica: [0, 1, 2]
+Writer active: False
+Current file contents:
+Replica 0: Updated by writer (version 1) at 22:27:28
+Replica 1: Updated by writer (version 1) at 22:27:28
+Replica 2: Updated by writer (version 1) at 22:27:28
+--------------------------------------------------
+
+Time: 2026-03-09 22:27:30
+Thread: Reader-8
+Action: Reader finished
+Replica used: 2
+Readers on each replica: [0, 1, 1]
+Writer active: False
+Current file contents:
+Replica 0: Updated by writer (version 1) at 22:27:28
+Replica 1: Updated by writer (version 1) at 22:27:28
+Replica 2: Updated by writer (version 1) at 22:27:28
+--------------------------------------------------
+
+Time: 2026-03-09 22:27:30
+Thread: Reader-6
+Action: Reader finished
+Replica used: 1
+Readers on each replica: [0, 0, 1]
+Writer active: False
+Current file contents:
+Replica 0: Updated by writer (version 1) at 22:27:28
+Replica 1: Updated by writer (version 1) at 22:27:28
+Replica 2: Updated by writer (version 1) at 22:27:28
+--------------------------------------------------
+
+Time: 2026-03-09 22:27:31
+Thread: Reader-9
+Action: Reader finished
+Replica used: 2
+Readers on each replica: [0, 0, 0]
+Writer active: False
+Current file contents:
+Replica 0: Updated by writer (version 1) at 22:27:28
+Replica 1: Updated by writer (version 1) at 22:27:28
+Replica 2: Updated by writer (version 1) at 22:27:28
+--------------------------------------------------
+
+Time: 2026-03-09 22:27:31
+Thread: Reader-11
+Action: Reader finished
+Replica used: 1
+Readers on each replica: [1, 0, 2]
+Writer active: False
+Current file contents:
+Replica 0: Updated by writer (version 1) at 22:27:28
+Replica 1: Updated by writer (version 1) at 22:27:28
+Replica 2: Updated by writer (version 1) at 22:27:28
+--------------------------------------------------
+
+Time: 2026-03-09 22:27:32
+Thread: Reader-12
+Action: Reader finished
+Replica used: 0
+Readers on each replica: [0, 0, 2]
+Writer active: False
+Current file contents:
+Replica 0: Updated by writer (version 1) at 22:27:28
+Replica 1: Updated by writer (version 1) at 22:27:28
+Replica 2: Updated by writer (version 1) at 22:27:28
+--------------------------------------------------
+
+Time: 2026-03-09 22:27:32
+Thread: Reader-13
+Action: Reader finished
+Replica used: 2
+Readers on each replica: [1, 1, 1]
+Writer active: False
+Current file contents:
+Replica 0: Updated by writer (version 1) at 22:27:28
+Replica 1: Updated by writer (version 1) at 22:27:28
+Replica 2: Updated by writer (version 1) at 22:27:28
+--------------------------------------------------
+
+Time: 2026-03-09 22:27:32
+Thread: Reader-15
+Action: Reader finished
+Replica used: 2
+Readers on each replica: [1, 1, 0]
+Writer active: False
+Current file contents:
+Replica 0: Updated by writer (version 1) at 22:27:28
+Replica 1: Updated by writer (version 1) at 22:27:28
+Replica 2: Updated by writer (version 1) at 22:27:28
+--------------------------------------------------
+
+Time: 2026-03-09 22:27:33
+Thread: Reader-14
+Action: Reader finished
+Replica used: 1
+Readers on each replica: [1, 0, 0]
+Writer active: False
+Current file contents:
+Replica 0: Updated by writer (version 1) at 22:27:28
+Replica 1: Updated by writer (version 1) at 22:27:28
+Replica 2: Updated by writer (version 1) at 22:27:28
+--------------------------------------------------
+
+Time: 2026-03-09 22:27:33
+Thread: Reader-16
+Action: Reader finished
+Replica used: 0
+Readers on each replica: [0, 0, 0]
+Writer active: False
+Current file contents:
+Replica 0: Updated by writer (version 1) at 22:27:28
+Replica 1: Updated by writer (version 1) at 22:27:28
+Replica 2: Updated by writer (version 1) at 22:27:28
+--------------------------------------------------
+
+Time: 2026-03-09 22:27:34
+Thread: Writer
+Action: Writer finished updating replicas
+Readers on each replica: [0, 0, 0]
+Writer active: True
+Current file contents:
+Replica 0: Updated by writer (version 2) at 22:27:33
+Replica 1: Updated by writer (version 2) at 22:27:33
+Replica 2: Updated by writer (version 2) at 22:27:33
+--------------------------------------------------
+
+Time: 2026-03-09 22:27:34
+Thread: Reader-17
+Action: Reader finished
+Replica used: 2
+Readers on each replica: [1, 2, 0]
+Writer active: False
+Current file contents:
+Replica 0: Updated by writer (version 2) at 22:27:33
+Replica 1: Updated by writer (version 2) at 22:27:33
+Replica 2: Updated by writer (version 2) at 22:27:33
+--------------------------------------------------
+
+Time: 2026-03-09 22:27:34
+Thread: Reader-20
+Action: Reader finished
+Replica used: 1
+Readers on each replica: [1, 1, 0]
+Writer active: False
+Current file contents:
+Replica 0: Updated by writer (version 2) at 22:27:33
+Replica 1: Updated by writer (version 2) at 22:27:33
+Replica 2: Updated by writer (version 2) at 22:27:33
+--------------------------------------------------
+
+Time: 2026-03-09 22:27:34
+Thread: Reader-19
+Action: Reader finished
+Replica used: 1
+Readers on each replica: [1, 0, 0]
+Writer active: False
+Current file contents:
+Replica 0: Updated by writer (version 2) at 22:27:33
+Replica 1: Updated by writer (version 2) at 22:27:33
+Replica 2: Updated by writer (version 2) at 22:27:33
+--------------------------------------------------
+
+Time: 2026-03-09 22:27:35
+Thread: Reader-18
+Action: Reader finished
+Replica used: 0
+Readers on each replica: [0, 0, 0]
+Writer active: False
+Current file contents:
+Replica 0: Updated by writer (version 2) at 22:27:33
+Replica 1: Updated by writer (version 2) at 22:27:33
+Replica 2: Updated by writer (version 2) at 22:27:33
+--------------------------------------------------
+
+Time: 2026-03-09 22:27:37
+Thread: Writer
+Action: Writer finished updating replicas
+Readers on each replica: [0, 0, 0]
+Writer active: True
+Current file contents:
+Replica 0: Updated by writer (version 3) at 22:27:36
+Replica 1: Updated by writer (version 3) at 22:27:36
+Replica 2: Updated by writer (version 3) at 22:27:36
+--------------------------------------------------
